@@ -1,0 +1,44 @@
+# Sumador
+# Sumador_4B
+# Comparador
+# Comparador_4B
+# Decodificador_7S
+# Multiplexor_4X1
+# Demultiplexor_1X4
+# Divisor_Frecuencia
+# Contador_2B
+# Displayer_4_7S
+
+
+# Decodificador_BCD_16B
+
+Este modulo es un decodificador BCD de 16 bits de entrada **[I]**, y 16 bits de salida **[O]**, la cual se actualiza con cada borde positivo de un reloj de entrada **[clk]**.
+
+El BCD (Binary Coded Decimal) se trata de la escritura de un numero en formato binario, es decir a través de 0 o 1, en la que envés de que cada partición de el numero represente una potencia de 2, se toma de a escuadras, y cada cuatro posiciones se indica una potencia de diez, siendo la escuadra menos representativa las unidades, seguida de las decenas, centenas, unidades de mil, etc.
+
+Por ejemplo, si queremos representar el numero 7598 en BCD, debe tomarse cada una de las cifras en base diez, llevarla a base dos, y luego concatenar, así:
+
+`7 -> 0111`
+`5 -> 0101`
+`9 -> 1001`
+`8 -> 1000`
+
+`BCD(7598) -> 0111010110011000`
+
+Sin embargo, para el decodificador BCD, se debe buscar una manera por la cual, se pueda generar el BCD teniendo solamente su código en binario, ya que la FPGA no es capaz de entender la base decimal.
+
+Se decidió utilizar un algoritmo el cual se encuentra mas detalladamente explicado en el siguiente vídeo, y fue la fuente de nuestra consulta para crear el modulo:
+
+https://www.youtube.com/watch?v=2JJxeKe5e5o
+
+El algoritmo es relativamente sencillo. Se crea un registro con longitud suficiente para almacenar tanto nuestra entrada en binario, como nuestra salida en BCD.
+
+El registro se inicia igualándose a la cantidad en binario. Leugo se le pide hacer una cantidad N de ciclos, donde N es la cantidad de bits que tiene nuestro binario. En cada ciclo se pide hacer lo siguiente:
+
+* Verifique si alguna de los espacios escuadra del BCD es mayor o igual a 5. (Unidades>=5 ,Decenas>=5 ...)
+* Si una escuadra cumple con la condicion anterior, sume 3 a la terna. ([Ej] Unidades=Unidades+3)
+* Finalize desplazando el registro a la izquierda un espacio. (X=X*2)
+
+En la siguiente tabla se puede ver el proceso de llevar el numero 156 (10011100) de binario a BCD, paso a paso:
+
+![](https://lh3.googleusercontent.com/I5pAHIpS5-G8w42as2m40Ua-3uA14ohCWcz6OuLaytzc-f0CnWEoH6wQMNF78JVQynw2kBXiw7zo7xgyf9KfCAHe9KOuL8MkXkW-mGJ3xCw5yOVtux8QMuCBcobNJ3J1SbkFvbv6V6pj4rMCxTCQsLsa8v8C96_ynNBd-gFeu2zMM2JjuwyK9Juj0v8A6wYQOrZPhGZk1bf9TbQijkvma-IzKzmtTi8JGnD0FxyV092FEDNbYG_9k-OnOrtJg4Oi8tlkEOez_YEnAY3TD_eBAnbPTMloJszEe73-b80CeZV7wA6BMPRqJticIGIa4zF8PFl5UoHwELflph-fvftD94vz78N_62Mj8REdPxKMq1UDeieXo0m2nAUmfKkEQfp-JOg1foS4Mb0IegOHvdCZItoHmZ16iRTCKL9kpM-2SSU5bBYnBjyd25XCA86oS5CSuBCBkll1pTzB0ij2ps3tagA-ceyrAYF9N3-l05EpuaMWTYosTOgIN26mleBkzc6J72U5oJtvM_lZaz97J6RCZG3rfIZUEhFKgCKI57Rz_wqq9QM_zX1lZfRM2hSMGUztQgPo_YnTjsQmrzlrouuBfR1tUMl4iMheN85xJLPWX1Xjlh6Wlvti1QJ9nAOzZmCSUAeC-U9GmND3L22YhN8443Vfy4JFUSpuuL5lrbDBrQMV4gHq6QcPxpY=w454-h410-no)
