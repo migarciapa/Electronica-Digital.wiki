@@ -1,5 +1,7 @@
 # Sumador
-Este modulo es un sumador de dos números **A** y **B** cada uno con una longitud de 1 bit, el cual nos da como resultado un numero **S** de 1 bit, siendo **S** igual a la suma de las entradas 
+Este modulo es un sumador de dos números **A** y **B** cada uno con una longitud de 1 bit, el cual nos da como resultado un numero **S** de 1 bit, siendo **S** igual a la suma de las entradas, en caso de que la suma sea un número mayor a 1 para lo cual es necesario representarlo con mas de 1 bit existe un **[Co]** carry de salida.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL-U9D6zBlsUEUlRP39KQ-GgRvezHzGYczCkK4M9TVS7QhvBYL) 
 
 # Sumador_4B
 # Comparador
