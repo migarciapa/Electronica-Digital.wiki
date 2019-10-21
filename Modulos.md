@@ -24,9 +24,13 @@ A partir de lo anterior se puede hacer el dibujo de la caja negra, el cual queda
 
 # Comparador
 
-
+Este modulo consiste en poder comparar dos números **A** y **B**, para saber si **A** es mas mayor, menor o igual a **B**.
+Para ello podemos plantear una tabla de verdad la cual tenga de entradas **A**, **B**, **GL** y **LL**, con **GL** siendo una entrada que nos indica si la comparación del bit anterior es mas grande y **LL** si en la comparación anterior A es menor que B, como en este comparador solo se hace uso de dos números de 1 bit cada uno no son necesarias, pero a futuro si se usaran. Ademas tiene salidas **G** y **L**, estas nos indican si **A** es mayor o menor a **B** respectivamente.
 
 # Comparador_4B
+
+Aquí al igual que en el sumador de 4 bits, reutilizamos el modulo anterior y construimos uno mas grande capaz de comparar dos números **A** y **B** de 4 bits cada uno, donde inicialmente compara el bit mas significativo de cada numero que estará en la posición A3 y B3, donde si uno es mayor o menor la salida es directamente ese resultado, en caso de ser iguales, se empieza a comparar el siguiente bit mas significativo hasta la posición Ao y Bo, si en ninguna de las comparaciones existe un bit que sea mas grande que el otro, entonces, se tiene una salida que nos indica si los números comparados son exactamente iguales.
+
 # Decodificador_7S
 # Multiplexor_4X1
 # Demultiplexor_1X4
