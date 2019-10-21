@@ -5,7 +5,12 @@ Podemos observar en la siguiente tabla de verdad, como son las salidas **S** y *
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL-U9D6zBlsUEUlRP39KQ-GgRvezHzGYczCkK4M9TVS7QhvBYL) 
 
+Teniendo esto, podemos dibujar la caja negra de nuestro sumador completo de 1 bit, con 3 entradas **A**, **B** y **Ci**, y 2 salidas **S** y **Co**
+
+![](http://www.quretec.com/u/vilo/edu/2003-04/ATABI_2004k/Arvuti/pics/faddr-1b.gif)
+
 # Sumador_4B
+
 # Comparador
 # Comparador_4B
 # Decodificador_7S
