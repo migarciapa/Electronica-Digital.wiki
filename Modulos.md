@@ -1,4 +1,6 @@
 # Sumador
+Este modulo es un sumador de dos números **A** y **B** cada uno con una longitud de 1 bit, el cual nos da como resultado un numero **S** de 1 bit, siendo **S** igual a la suma de las entradas 
+
 # Sumador_4B
 # Comparador
 # Comparador_4B
