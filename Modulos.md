@@ -9,6 +9,10 @@ Teniendo esto, podemos dibujar la caja negra de nuestro sumador completo de 1 bi
 
 ![](http://www.quretec.com/u/vilo/edu/2003-04/ATABI_2004k/Arvuti/pics/faddr-1b.gif)
 
+Dentro de dicha caja se puede poner la siguiente configuración de compuertas lógicas a partir de la tabla de verdad.
+
+![](https://2.bp.blogspot.com/_bdCyDpgjAKc/STtOQ-eB9TI/AAAAAAAAAB8/NMVc09XIm-c/s320/sumadorcompleto.gif)
+
 # Sumador_4B
 
 Haciendo uso de 4 sumadores de 1 bit del punto anterior se genera un modulo mas grande el cual tiene como entradas un numero **A** y uno **B** de 4 bits cada uno, donde el bit menos significativo esta asignado a la posición en la posición Ao y Bo, y el mas significativo esta en la A3 y B3, el **Co** del primer sumador de 1 bit sera el **Ci** del segundo y asi sucesivamente hasta que el **Co** del ultimo sumador de 1 bit sera el **Co** de todo el modulo. Con salidas **S** de 4 bits y **Co** de 1 bit.
@@ -19,6 +23,9 @@ A partir de lo anterior se puede hacer el dibujo de la caja negra, el cual queda
 
 
 # Comparador
+
+
+
 # Comparador_4B
 # Decodificador_7S
 # Multiplexor_4X1
