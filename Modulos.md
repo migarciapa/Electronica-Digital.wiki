@@ -1,7 +1,7 @@
 # Sumador
 Este modulo es un sumador de dos números **A** y **B** cada uno con una longitud de 1 bit, el cual nos da como resultado un numero **S** de 1 bit, siendo **S** igual a la suma de las entradas, en caso de que la suma sea un número mayor a 1 para lo cual es necesario representarlo con mas de 1 bit existe un **[Co]** carry de salida.
 
-Podemos observar en la siguiente tabla de verdad como son las salidas **S** y **Co** a partir de las entradas **A** y **B** ademas de una nueva entrada **[Ci]** carry de entrada, la cual es usada para la suma de números con mas de 1 bit de longitud.
+Podemos observar en la siguiente tabla de verdad, como son las salidas **S** y **Co** a partir de las entradas **A** y **B**, ademas de una nueva entrada **[Ci]** carry de entrada, la cual es usada para la suma de números con mas de 1 bit de longitud.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL-U9D6zBlsUEUlRP39KQ-GgRvezHzGYczCkK4M9TVS7QhvBYL) 
 
