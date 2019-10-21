@@ -11,6 +11,13 @@ Teniendo esto, podemos dibujar la caja negra de nuestro sumador completo de 1 bi
 
 # Sumador_4B
 
+Haciendo uso de 4 sumadores de 1 bit del punto anterior se genera un modulo mas grande el cual tiene como entradas un numero **A** y uno **B** de 4 bits cada uno, donde el bit menos significativo esta asignado a la posición en la posición Ao y Bo, y el mas significativo esta en la A3 y B3, el **Co** del primer sumador de 1 bit sera el **Ci** del segundo y asi sucesivamente hasta que el **Co** del ultimo sumador de 1 bit sera el **Co** de todo el modulo. Con salidas **S** de 4 bits y **Co** de 1 bit.
+
+A partir de lo anterior se puede hacer el dibujo de la caja negra, el cual queda de la siguiente manera:
+
+![](https://raw.githubusercontent.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/master/lab/lab02-sumador4b/doc/sum4b.jpg) 
+
+
 # Comparador
 # Comparador_4B
 # Decodificador_7S
