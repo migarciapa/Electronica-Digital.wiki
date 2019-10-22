@@ -62,11 +62,11 @@ Este modulo esta hecho principalmente para disminuir la velocidad de cambio que 
 
 # Contador_2B
 
-Este modulo tiene la finalidad de ser la señal de control del multiplexor y demultiplexor, teniendo como entrada la señal de salida del divisor de frecuencia **Oclk** 
+Este modulo tiene la finalidad de ser la señal de control del multiplexor y demultiplexor, teniendo como entrada la señal de salida del divisor de frecuencia **Oclk**, y como salida un número **C** de 2 bits, que solo podra tener valores de 00, 01, 10 y 11.
 
 # Displayer_4_7S
 
-
+En este modulo se hace una combinación de todos los módulos anteriores, ya que la finalidad de este bloque es lograr visualizar en varios displays la salida **S** de la suma de dos numeros **A** y **B** de 4 bits cada uno, en base hexadecimal, para lo cual es necesario usar el divisor de frecuencia junto con el multiplexor y contador, para lograr que se vea el resultado en varios displays "al mismo tiempo".
 
 # Decodificador_BCD_16B
 
