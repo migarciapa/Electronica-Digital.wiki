@@ -32,11 +32,40 @@ Para ello podemos plantear una tabla de verdad la cual tenga de entradas **A**, 
 Aquí al igual que en el sumador de 4 bits, reutilizamos el modulo anterior y construimos uno mas grande capaz de comparar dos números **A** y **B** de 4 bits cada uno, donde inicialmente compara el bit mas significativo de cada numero que estará en la posición A3 y B3, donde si uno es mayor o menor la salida es directamente ese resultado, en caso de ser iguales, se empieza a comparar el siguiente bit mas significativo hasta la posición Ao y Bo, si en ninguna de las comparaciones existe un bit que sea mas grande que el otro, entonces, se tiene una salida que nos indica si los números comparados son exactamente iguales.
 
 # Decodificador_7S
+
+Este modulo se implementa para lograr la correcta visualización de un numero en un display de 7 segmentos, para lo cual se hace uso de una entrada **X** con una longitud de 4 bits, la cual nos permite representar del 0 al 15 en base hexadecimal,
+y una salida **D** de 7 bits que son los encargados de indicarle al display cuales leds necesita encender.
+
+![](https://controlautomaticoeducacion.com/wp-content/uploads/4x7seg_slow.gif)
+
+Para esto se plantea la siguiente tabla de verdad, donde a cada numero decimal se le asigna una salida **D**, podemos mostrar estas salidas con una serie de compuertas lógicas y lograr el comportamiento deseado e el circuito.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QQr73RnCZT0BN50gxYoJUFxgeBdw5SfQxqjccqvYTTQsYTQo)
+
 # Multiplexor_4X1
+
+Este modulo es la base para visualizar un número de mas de 2 cifras en dos displays distintos al mismo tiempo, ya que, nos permite controlar a partir de una señal de control/selección **S**, que valor mostrara la salida **M**, teniendo en cuenta que estara limitaada a los valores de entrada **A, B, C** o **D**, con esto podemos controlar que anodo de que display queremos ver encendido en un instante de tiempo t.
+
+![](https://alonsodub.files.wordpress.com/2012/08/mux4.png)
+ 
 # Demultiplexor_1X4
+
+Este modulo es lo contrario a un multiplexor, ya que a partir de una entrada **F** y una señal de seleccion/control, decide en que salida **A, B, C** o **D**, se muestra la señal entrante.
+
+![](https://4.bp.blogspot.com/-Fsz2Rfh5rPw/XOL3Dvr_igI/AAAAAAABGp4/VnwVO9ipA0kUZRKUo9Me-r9DFH1dJl9wACLcBGAs/s1600/Tutorial%2Bsobre%2Bdecodificador%2Bdigital%2Bdemultiplexor%2B%2528DEMUX%2529.jpg)
+
 # Divisor_Frecuencia
+
+Este modulo esta hecho principalmente para disminuir la velocidad de cambio que tiene la señal de reloj que viene por defecto en la FPGA, ya que tiene una frecuencia de unos 50 Mhz, para ello se usa una entrada **Clk** (reloj de la FPGA), y una salida **Oclk**, que tiene un valor de frecuencia deseado.
+
+![](https://www.digilogic.es/blog/wp-content/uploads/2016/08/freqdiv.png)
+
 # Contador_2B
+
+Este modulo tiene la finalidad de ser la señal de control del multiplexor y demultiplexor, teniendo como entrada la señal de salida del divisor de frecuencia **Oclk** 
+
 # Displayer_4_7S
+
 
 
 # Decodificador_BCD_16B
